@@ -1,0 +1,15 @@
+.gitkeep
+Document.png
+FaxMachine.png
+FaxMan.png
+FaxMan.pxo
+FaxMan_0001.png
+FaxMan_0002.png
+FaxMan_0003.png
+FaxMan_0004.png
+FaxMan_0005.png
+FaxMan_0006.png
+FaxMan_0007.png
+Floor.png
+Menu.ttf
+music.wav

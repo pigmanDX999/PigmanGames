@@ -34,10 +34,9 @@ body
 {
     background-color: darkslategray;
     overflow-x: hidden;
-
-
+    margin: 0;
+    padding: 0;
 }
-
 video {
     display: block;
     margin: 0;
