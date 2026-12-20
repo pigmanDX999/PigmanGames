@@ -1,0 +1,44 @@
+@keyframes move {
+    from {
+        transform: translate(-600px,0px);
+    }
+    to {
+        transform: translate(600px, 0px);
+    }
+}
+
+h1 {
+    text-align: center;
+    color: darkgoldenrod;
+    scale: 2.3;
+}
+h2
+{
+    color: darkorange;
+    text-align: center;
+    scale: 2;
+}
+p
+{
+    color: darkseagreen;
+    text-align: center;
+    scale: 2.3;
+}
+h3 {
+    scale: 300%;
+    color: lightgray;
+    text-align: center;
+    animation: move 15s alternate infinite;
+}
+body
+{
+    background-color: darkslategray;
+    overflow-x: hidden;
+
+
+}
+
+video {
+    display: block;
+    margin: 0;
+}
